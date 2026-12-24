@@ -1,0 +1,83 @@
+{
+  "sites": [
+    {
+      "key": "gongban",
+      "name": "🎬公版影视｜点播",
+      "type": 1,
+      "api": "http://47.243.185.110:8081/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "categories": [
+        "公版电影",
+        "公版剧集",
+        "精选电影"
+      ]
+    },
+    {
+      "key": "xiaoxue",
+      "name": "📚小学课堂｜学习",
+      "type": 1,
+      "api": "http://47.243.185.110:8081/api.php/provide/edu/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "categories": [
+        "5年级语文",
+        "5年级数学",
+        "5年级英语",
+        "古诗词动画",
+        "口算练习",
+        "拼音识字",
+        "1年级语文",
+        "1年级数学",
+        "1年级英语",
+        "2年级语文",
+        "2年级数学",
+        "2年级英语",
+        "3年级语文",
+        "3年级数学",
+        "3年级英语",
+        "4年级语文",
+        "4年级数学",
+        "4年级英语",
+        "6年级语文",
+        "6年级数学",
+        "6年级英语"
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "name": "直播·央视卫视",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/172137385/tvbox-config@main/lives.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "点播·公版电影(2657部)",
+      "type": 0,
+      "url": "https://dearbulut.github.io/iptv/playlists/vod/movies.m3u",
+      "playerType": 1,
+      "ua": "Mozilla/5.0"
+    },
+    {
+      "name": "点播·公版剧集(3883集)",
+      "type": 0,
+      "url": "https://dearbulut.github.io/iptv/playlists/vod/series.m3u",
+      "playerType": 1,
+      "ua": "Mozilla/5.0"
+    },
+    {
+      "name": "点播·精选公版电影(29部)",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/movies.m3u",
+      "playerType": 1,
+      "ua": "Mozilla/5.0"
+    }
+  ],
+  "parses": []
+}
