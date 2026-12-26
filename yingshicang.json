@@ -53,9 +53,20 @@
     {
       "name": "直播·央视卫视",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/172137385/tvbox-config@main/lives.txt",
+      "url": "https://cdn.jsdelivr.net/gh/172137385/tvbox-config@main/lives-merged.txt",
       "playerType": 1,
-      "ua": "okhttp/3.15"
+      "ua": "okhttp/3.15",
+      "epg": "https://live.fanmingming.com/e.xml",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
+    },
+    {
+      "name": "直播·备用(服务器)",
+      "type": 0,
+      "url": "https://47-243-185-110.sslip.io/lives.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "https://live.fanmingming.com/e.xml",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
     },
     {
       "name": "点播·公版电影(2657部)",
