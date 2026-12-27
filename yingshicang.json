@@ -53,7 +53,7 @@
     {
       "name": "直播·央视卫视",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/172137385/tvbox-config@main/lives-merged.txt",
+      "url": "https://gcore.jsdelivr.net/gh/172137385/tvbox-config@main/lives-merged.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
