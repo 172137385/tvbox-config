@@ -1,18 +1,20 @@
 {
   "sites": [
     {
-      "key": "gongban",
-      "name": "🎬公版影视｜点播",
+      "key": "guochan",
+      "name": "🎬国产影视｜点播",
       "type": 1,
-      "api": "http://47.243.185.110:8081/api.php/provide/vod/",
+      "api": "http://47.243.185.110:8081/api.php/provide/edu/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 0,
       "categories": [
-        "公版电影",
-        "公版剧集",
-        "精选电影"
+        "国产剧",
+        "国产电影",
+        "综艺",
+        "纪录片",
+        "相声小品",
+        "戏曲"
       ]
     },
     {
@@ -70,27 +72,6 @@
       "ua": "okhttp/3.15",
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
       "logo": "https://live.fanmingming.com/tv/{name}.png"
-    },
-    {
-      "name": "点播·公版电影(2657部)",
-      "type": 0,
-      "url": "https://dearbulut.github.io/iptv/playlists/vod/movies.m3u",
-      "playerType": 1,
-      "ua": "Mozilla/5.0"
-    },
-    {
-      "name": "点播·公版剧集(3883集)",
-      "type": 0,
-      "url": "https://dearbulut.github.io/iptv/playlists/vod/series.m3u",
-      "playerType": 1,
-      "ua": "Mozilla/5.0"
-    },
-    {
-      "name": "点播·精选公版电影(29部)",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/onlinem3u/publicdomainm3u/main/movies.m3u",
-      "playerType": 1,
-      "ua": "Mozilla/5.0"
     }
   ],
   "parses": []
